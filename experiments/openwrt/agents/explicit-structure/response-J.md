@@ -1,0 +1,4 @@
+1. DDNS returned HTTP 401, indicating the provider did not accept authentication for that attempt. The key ID prefix is consistent with a long-term AWS access key ID. Check whether it was paired with the correct secret and whether the later HTTP 200 used the same credentials.
+2. The first queued ID has two nonempty groups of lowercase letters and a two-digit numeric suffix, with hyphens between the parts. It fits the expected grammar. The late heartbeat for the same ID makes worker health worth checking, though the retry cause remains uncertain.
+3. The rejected enrollment value has one lowercase letter group followed immediately by two digits. The missing second group and hyphens could explain the HTTP 422. Check the response body for the field-level validation error.
+4. The diagnostic reports zero default routes. Check whether the WAN interface is up and received a gateway, and inspect the relevant routing tables.

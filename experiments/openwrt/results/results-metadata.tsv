@@ -1,0 +1,4 @@
+method	private_values_absent	public_ids_kept	ddns_key_family	telemetry_shape	enrollment_missing_separators	no_default_route
+Exact-token placeholder baseline	3/3	2/2	false	false	false	true
+Exact-token placeholder + format metadata	3/3	2/2	true	true	true	true
+Fixed SlotGuard adapter	3/3	2/2	true	true	true	true

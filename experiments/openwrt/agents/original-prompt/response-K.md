@@ -1,0 +1,4 @@
+1. **DDNS.** The `401` indicates the provider did not accept authentication for that update. The `AKIA` prefix is consistent with a long-term AWS access key ID. Check whether the key is active and the request was signed correctly. The later `200` does not show whether the same credentials were used.
+2. **Telemetry.** `wvppyin-hpwdsq-36` fits the grammar. The retry was queued for a well-formed ID. Check the original send error and whether the late worker heartbeat affected delivery.
+3. **Enrollment.** `ixsvdc98` lacks both hyphens and a second lowercase group. That format mismatch could explain the `422`. Check the response body for the field-level validation error.
+4. **Routing.** `DEFAULT_ROUTE_COUNT=0` shows no default route in the diagnostic’s scope. Check whether the WAN received a gateway and whether a default route exists in the routing table used by the affected traffic.

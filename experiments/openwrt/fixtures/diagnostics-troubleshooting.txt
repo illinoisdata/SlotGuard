@@ -1,0 +1,30 @@
+{
+	"kernel": "6.6.119",
+	"hostname": "OpenWrt",
+	"system": "ARMv8 Processor rev 0",
+	"model": "linux,dummy-virt",
+	"board_name": "linux,dummy-virt",
+	"rootfs_type": "initramfs",
+	"release": {
+		"distribution": "OpenWrt",
+		"version": "24.10.5",
+		"revision": "r29087-d9c5716d1d",
+		"target": "armsr/armv8",
+		"description": "OpenWrt 24.10.5 r29087-d9c5716d1d",
+		"builddate": "1766005702"
+	}
+}
+root@OpenWrt:~# uci -c /tmp/sg-config show support
+support.main=router
+support.main.private_device_id='fixture-router-42'
+support.main.enrollment_id='router37'
+root@OpenWrt:~# echo DEFAULT_ROUTE_COUNT=$(ip route show default | wc -l)
+DEFAULT_ROUTE_COUNT=0
+root@OpenWrt:~# logread | grep -- "-fixture:"; echo SG_LOG_END
+Mon Dec  7 17:42:09 2026 user.notice ddns-fixture: provider update failed status=401 access_key_id=AKIAIOSFODNN7EXAMPLE
+Mon Dec  7 17:42:09 2026 user.notice telemetry-fixture: retry queued for fixture-router-42
+Mon Dec  7 17:42:09 2026 user.notice watchdog-fixture: worker heartbeat late for fixture-router-42
+Mon Dec  7 17:42:09 2026 user.notice ddns-fixture: provider update succeeded status=200
+Mon Dec  7 17:42:09 2026 user.notice telemetry-fixture: retry queued for public-demo-07
+Mon Dec  7 17:42:09 2026 user.notice enrollment-fixture: registration rejected status=422 value=router37
+Mon Dec  7 17:42:10 2026 user.notice catalog-fixture: public template fixture-router-420 selected

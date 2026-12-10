@@ -1,0 +1,4 @@
+1. **DDNS:** The 401 indicates that the provider rejected authentication. The `AKIA` prefix is consistent with a long-term AWS access key ID. Check whether the provider expects AWS credentials and whether the failed attempt used the same credentials as the later 200.
+2. **Telemetry:** `wvppyin-hpwdsq-36` fits the expected grammar. The late heartbeat for the same ID makes a worker delay worth investigating. Check the original failure reason and worker logs.
+3. **Enrollment:** `ixsvdc98` lacks the required hyphens and second letter group, which could explain the 422. Check the response body for the exact validation error.
+4. **Routing:** `DEFAULT_ROUTE_COUNT=0` shows that the diagnostic found no default route. Check the WAN interface, its assigned gateway, and the routing table used by the affected traffic.

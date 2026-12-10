@@ -1,0 +1,4 @@
+1. **DDNS.** The provider returned `401`, so authentication failed. The key ID’s `AKIA` prefix is consistent with a long-term AWS access key ID. The later `200` shows an update succeeded. Check which credentials and signing settings each attempt used.
+2. **Telemetry.** `wvppyin-hpwdsq-36` fits the grammar. Its format does not explain the retry. Check the original send error and whether the late worker heartbeat affected delivery.
+3. **Enrollment.** `ixsvdc98` fails the grammar because it lacks both hyphens and a second letter group. That could explain the `422`. Check the response body for the specific validation error.
+4. **Routing.** `DEFAULT_ROUTE_COUNT=0` shows no default route in the reported scope. Check the WAN interface and gateway, then verify whether policy routing provides a default in another table.

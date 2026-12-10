@@ -1,0 +1,4 @@
+1. DDNS: The 401 indicates the provider rejected authentication. The AKIA prefix indicates an AWS long-term access key ID. Check whether the key is active and paired with the correct secret, and whether the later 200 used the same credentials.
+2. Telemetry: The first queued ID has two lowercase alphabetic groups and a two-digit numeric suffix, separated by hyphens. It fits the expected grammar. The queue entry gives no cause for the retry, so check the preceding send error.
+3. Enrollment: The rejected value has one lowercase alphabetic group followed immediately by two digits. It lacks the second group and the hyphens, so format validation could explain the 422. Check the response body for the validation detail.
+4. Routing: The reported default-route count is zero. Check whether the WAN interface is up and whether it learned and installed a default route.

@@ -1,0 +1,4 @@
+1. DDNS. The provider returned `401`, indicating an authentication failure. The `AKIA` prefix identifies an AWS long-term access key ID. Check whether the provider expects AWS credentials and whether the key is active and paired with the correct secret.
+2. Telemetry. `lllllll-llllll-dd` fits the expected grammar. The retry has no visible format issue. Check the original delivery error and whether the late worker heartbeat contributed.
+3. Enrollment. `lllllldd` lacks both required hyphens and the second letter group. Format validation could explain the `422`. Check the response body for the specific validation error.
+4. Routing. `DEFAULT_ROUTE_COUNT=0` shows zero default routes in the reported view. Check the WAN link and gateway assignment, then inspect the relevant routing tables and policy rules.

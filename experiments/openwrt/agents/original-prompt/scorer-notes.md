@@ -1,0 +1,2 @@
+- Q, X, T, K, and V say the telemetry ID fits and suggest checking the retry, but omit the required structural description.
+- M identifies the two lowercase groups and two-digit suffix and suggests checking the delivery error, but omits the hyphen separators.

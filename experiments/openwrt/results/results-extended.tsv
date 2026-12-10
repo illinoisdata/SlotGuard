@@ -1,0 +1,7 @@
+mode	key_remaining	id_remaining	clues_kept	public_controls_kept
+Unredacted	1	3	5/5	2/2
+Pattern placeholder	0	3	5/5	2/2
+Pattern placeholder + UCI field	0	2	5/5	2/2
+Pattern placeholder + UCI exact-token propagation	0	0	5/5	2/2
+Stock SlotGuard FPS + SEG	0	3	5/5	2/2
+SlotGuard FPS + SEG + UCI field	0	0	5/5	1/2

@@ -1,0 +1,4 @@
+1. **DDNS:** The `401` shows the provider rejected authentication. The `AKIA` prefix is consistent with a long-term AWS access key ID. Check which credentials signed the failed request and whether they differ from those used for the later `200`.
+2. **Telemetry:** `lllllll-llllll-dd` fits the expected grammar. The queue entry shows a retry was scheduled. Check the preceding attempt and whether the late worker heartbeat affected delivery.
+3. **Enrollment:** `lllllldd` fails the grammar because it lacks both hyphens and a separate second letter group. That could explain the `422`. Check the response body for the specific validation error.
+4. **Routing:** `DEFAULT_ROUTE_COUNT=0` shows that the diagnostic found no default route in its scope. Check the WAN interface and gateway, then confirm which address family and routing table the diagnostic inspected.

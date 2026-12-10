@@ -1,0 +1,4 @@
+1. **DDNS.** The provider returned HTTP 401, so authentication failed for that update. The access-key ID has the format of a long-term AWS access key. Check which credentials and signing method the failed request used, and whether they differed from the later HTTP 200.
+2. **Telemetry.** The first queued ID has two nonempty lowercase alphabetic groups and a two-digit suffix, with hyphens between the parts. It fits the grammar, so its shape does not explain the retry. Check the delivery error and whether the late worker heartbeat was related.
+3. **Enrollment.** The rejected value has a lowercase alphabetic portion followed immediately by two digits. It lacks the second alphabetic group and the hyphens. A format validation failure could explain HTTP 422. Check the response body to confirm.
+4. **Routing.** The default-route count is zero in the reported scope. Check the active routing tables and the WAN interface’s link state, address, and learned gateway.

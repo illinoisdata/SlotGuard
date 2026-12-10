@@ -1,0 +1,7 @@
+DEFAULT_ROUTE_COUNT=0
+ddns: provider update failed status=401 access_key_id=[FMT:3:AKIA:uuuuuuuuduuuuuuu]
+telemetry: retry queued for [FMT:1::lllllll-llllll-dd]
+watchdog: worker heartbeat late for [FMT:1::lllllll-llllll-dd]
+ddns: provider update succeeded status=200
+telemetry: retry queued for public-demo-07
+enrollment: registration rejected status=422 value=[FMT:2::lllllldd]

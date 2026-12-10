@@ -1,0 +1,7 @@
+# Method-label-blind OpenWrt agent replay
+
+The paired excerpts were generated from the same OpenWrt 24.10.5 capture, with the same selection, line order, and removal of dates, syslog prefixes, and fixture tag suffixes. Each fresh agent saw only the shared prompt and one excerpt. A random bit selected the representation assigned to A. A received metadata-excerpt.txt and B received slotguard-excerpt.txt. The prompt included the same format legend and expected device ID grammar for both agents. The evidence representation was visible. The labels and scoring key were withheld from the answering agents. The scorer knew the assignment.
+
+Protocol.md records scoring criteria set before the calls. Response-a.md and response-b.md contain the returned answers. All four answers in each response met the corresponding criterion. Both recognized the key family and treated 401 as an authentication rejection with the exact credential issue unresolved. Both identified the valid telemetry syntax and deferred retry causality, identified a plausible enrollment format error, and recommended checking WAN gateway or route state.
+
+There was one agent response per representation and one captured bundle. The test measures evidence-grounded judgments and next checks on this fixture. It does not execute repair actions, compare performance on independently sampled cases, or estimate equivalence, runtime, or time to resolution. No tools were used by the answering agents.

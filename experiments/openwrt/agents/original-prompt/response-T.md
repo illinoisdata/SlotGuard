@@ -1,0 +1,4 @@
+1. **DDNS:** The update returned `401`, indicating an authentication failure. The `AKIA` prefix is consistent with a long-term AWS access key ID. Check the configured key pair and request signing. The later `200` confirms a successful update, but the excerpt does not establish whether it used the same credentials.
+2. **Telemetry:** `lllllll-llllll-dd` matches the expected grammar. An ID-format error is therefore unlikely to explain the retry. Check the original send error and whether the late worker heartbeat coincided with it.
+3. **Enrollment:** `lllllldd` lacks both required hyphens and the second alphabetic group. That mismatch could explain the `422`. Check the response body for the field-level validation error.
+4. **Routing:** `DEFAULT_ROUTE_COUNT=0` shows that the diagnostic found no default route. Check the WAN interface state, whether it received a gateway, and which routing table and address family the diagnostic queried.
